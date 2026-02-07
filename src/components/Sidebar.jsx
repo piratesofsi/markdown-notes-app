@@ -10,7 +10,7 @@ const Sidebar = ({ notes, activeId, onAdd, onSelect, onDelete }) => {
          {/* Notes name  + add note button  */}
          <div className='flex justify-between items-center pb-6 px-7 py-5 border-b dark:border-gray-700 light:border-gray-300'>
             <div className='text-2xl font-bold dark:text-white  '> Notes </div>
-            <button className='text-blue-500 cursor-pointer  ' onClick={onAdd}>Add</button>
+            <button className='text-blue-500 cursor-pointer font-bold  ' onClick={onAdd}>Add</button>
          </div>
 
          {/* title + delete +preview + last modified comes in one box 
@@ -37,7 +37,7 @@ const Sidebar = ({ notes, activeId, onAdd, onSelect, onDelete }) => {
 
                         <div className="flex justify-between items-center" >
                            {note.title || "untitled"}
-                           <button className='cursor-pointer' onClick={(e) => {
+                           <button className='cursor-pointer font-bold' onClick={(e) => {
                               e.stopPropagation();
                               onDelete(note.id);
                            }}>Delete</button>
